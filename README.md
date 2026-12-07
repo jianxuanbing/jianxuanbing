@@ -268,7 +268,7 @@ Copilot                  0 lines             ░░░░░░░░░░░�
 <td valign="top">
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#8029](https://github.com/farion1231/cc-switch/issues/8029#issuecomment-6159311841) in [farion1231/cc-switch](https://github.com/farion1231/cc-switch)
+1. ℹ️ Labeled issue [#1785](https://github.com/BytePioneer-AI/codex-host/issues/1785) in [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host)
 <!--END_SECTION:activity-->
 
 </td>
